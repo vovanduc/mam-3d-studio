@@ -1,0 +1,45 @@
+{
+  "project": "MẮM MINI COLLECTION",
+  "status": "concept-approved-not-printed",
+  "masterCharacter": "Mắm",
+  "referenceSource": "MakerWorld model 2762284",
+  "licenseReviewRequired": true,
+  "targetSizesMm": [
+    50,
+    80
+  ],
+  "editions": [
+    {
+      "id": "MAM-01",
+      "name": "Sitting",
+      "status": "concept"
+    },
+    {
+      "id": "MAM-02",
+      "name": "Standing",
+      "status": "concept"
+    },
+    {
+      "id": "MAM-03",
+      "name": "Lying",
+      "status": "concept"
+    },
+    {
+      "id": "MAM-04",
+      "name": "Football",
+      "status": "concept"
+    },
+    {
+      "id": "MAM-05",
+      "name": "Sleeping",
+      "status": "concept"
+    }
+  ],
+  "production": {
+    "sculptReady": false,
+    "realGlbReady": false,
+    "stlReady": false,
+    "multiColor3mfReady": false,
+    "printTested": false
+  }
+}
