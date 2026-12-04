@@ -1,0 +1,18 @@
+{
+  "id": "MAM-01",
+  "name": "Mắm Sitting",
+  "status": "concept-only",
+  "sizeMm": 50,
+  "alternateSizeMm": 80,
+  "accessory": "red-scarf",
+  "expression": "happy",
+  "personalization": "MẮM",
+  "colors": [
+    "black",
+    "off-white",
+    "red",
+    "pink"
+  ],
+  "mesh": "/models/mam-01.glb",
+  "printValidated": false
+}
