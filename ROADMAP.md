@@ -1,0 +1,25 @@
+# MẮM 3D Studio — Roadmap
+
+Updated 2026-12-04. Concept art is not printable geometry.
+
+| Stage | Deliverable | Status |
+|---|---|---|
+| V0.1 | Mắm photos and MakerWorld source reference | Supplied in conversation, binaries not uploaded here |
+| V0.2 | Realistic five-pose concept image | Direction approved |
+| V0.3 | GitHub docs and review site scaffold | In progress |
+| V0.4 | Detailed master Mắm sculpture | Not built |
+| V0.5 | Five final pose meshes | Not built |
+| V0.6 | Interactive viewer displaying real GLB | Scaffold only |
+| V0.7 | Color separation and Bambu Studio validation | Not started |
+| V0.8 | Physical print tests: 50mm and 80mm | Not started |
+| V1.0 | Released, print-validated STL/3MF | Not started |
+
+## Next actions
+- [ ] Check MakerWorld source model license and redistribution limits
+- [ ] Analyze supplied Dog_stls.zip / Dog.3mf locally
+- [ ] Sculpt Mắm face with identifying fur and markings
+- [ ] Present front, side, back and 45-degree renders of actual mesh
+- [ ] Approve MAM-01 before deriving remaining poses
+- [ ] Build color/material-separated production geometry
+- [ ] Test structural integrity of keychain loop and fur
+- [ ] Inspect slicer previews; test-print 50mm and 80mm
