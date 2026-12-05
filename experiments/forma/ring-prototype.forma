@@ -1,0 +1,4 @@
+units("mm")
+ring = torus(3.8, 1.2)
+  | rot(90, 0, 0)
+  | mat("silver_loop", color=(0.65, 0.67, 0.72), metallic=0.5, roughness=0.4)
