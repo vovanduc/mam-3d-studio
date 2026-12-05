@@ -13,3 +13,11 @@
 - Risk: source poster is not an isolated object photograph; likely image-to-3D ambiguity.
 
 Do not label 5 versions complete. Only one exploratory MAM-01 mesh was generated.
+
+## 2026-12-05 — Visual QA update
+
+**REJECTED MAM-01 v0.1.** Opened the actual fal thumbnail at 512×512. It depicts several full dogs, floating dog parts and multiple ring shapes, not one isolated sitting dog. Therefore do not promote this GLB to the 3D Studio, Bambu Studio or STL exports. The model itself has not been downloaded to local workspace, so manifoldness/face count/thickness remain unchecked. The earlier label "unreviewed" is superseded by this visual rejection.
+
+**Corrective next input**: the actual owner-supplied single sitting photograph (2026-12-04 Screenshot at 22.20.45.png) has been cropped privately to one dog (694×1009 JPEG). It is not committed because repository is public. A studio single-subject image could improve generation further, but should be grounded in owner photos, not a multi-object concept board.
+
+**Blocker:** fal connected account Duc Vo returned `balance_exhausted` on upload. Further uploads and generations are halted until credits are added. No automatic retry is authorized. Use the same generation endpoint after credit restoration, and continue separately with mesh QA and Blender adjustments.
