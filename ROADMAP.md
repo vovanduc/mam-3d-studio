@@ -1,6 +1,6 @@
 # MẮM 3D Studio — Roadmap
 
-Updated 2026-12-05. Concept art is not printable geometry.
+Updated 2026-12-05. Concept art is not printable geometry. Forma evaluated for optional CAD/DFM integration (research + sample script only, **not executed**).
 
 | Stage | Deliverable | Status |
 |---|---|---|
@@ -13,6 +13,14 @@ Updated 2026-12-05. Concept art is not printable geometry.
 | V0.7 | Color separation and Bambu Studio validation | Not started |
 | V0.8 | Physical print tests: 50mm and 80mm | Not started |
 | V1.0 | Released, print-validated STL/3MF | Not started |
+
+## Optional tools R&D
+- [x] Review Forma v0.4.5 Rust/MCP/WASM and `forma-print` source/docs: [assessment](docs/forma-research-assessment.md)
+- [x] Add a standalone loop-geometry pilot script: [experiments/forma](experiments/forma/)
+- [ ] Run Forma engine smoke test in pinned environment, export sample GLB/3MF and inspect in Bambu Studio
+- [ ] Run `forma-print` DFM on a genuine single-Mắm mesh only after source mesh passes identity QA
+- [ ] Check GPL obligations before embedding or distributing Forma code
+- [ ] Revisit Kiln if actual code/weights are released
 
 ## Next actions
 - [ ] Check MakerWorld source model license and redistribution limits
