@@ -1,0 +1,22 @@
+{
+  "id": "MAM-01",
+  "revision": "v0.1-ai",
+  "status": "generated-unreviewed",
+  "createdOn": "2026-12-05",
+  "provider": "fal",
+  "model": "fal-ai/hunyuan-3d/v3.1/pro/image-to-3d",
+  "source": "Approved multi-view concept poster (not direct original photos)",
+  "inputImage": "https://v3b.fal.media/files/b/0ab527fe/UWn9U7t2qs43Dkct7RFm-_a_high_detail_product_design_showcase_for_a_3d_pri.png",
+  "outputs": {
+    "glb": "https://v3b.fal.media/files/b/0ab52811/MvFa4wxm11bjZAioHYNKA_model.glb",
+    "thumbnail": "https://v3b.fal.media/files/b/0ab52811/YPSA9qa0VXpgo9K86KFPB_preview.png",
+    "obj": "https://v3b.fal.media/files/b/0ab52811/DE4-zCTrkuHOzswAaz1_X_fe76ac3955c4d5c745b7558f0fee0ee0.obj",
+    "texture": "https://v3b.fal.media/files/b/0ab52810/TtIFyMCP6GuOuSBdPDzVB_texture_20250901.png"
+  },
+  "filesHostedExternally": true,
+  "meshDownloadedToRepo": false,
+  "printValidated": false,
+  "likenessApproved": false,
+  "geometryInspected": false,
+  "notes": "AI model of a poster showing several views/options can accidentally blend different views or poster annotations. Inspect actual mesh and compare to real photos before approval."
+}
