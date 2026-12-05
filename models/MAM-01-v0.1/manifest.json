@@ -1,7 +1,7 @@
 {
   "id": "MAM-01",
   "revision": "v0.1-ai",
-  "status": "generated-unreviewed",
+  "status": "rejected-multi-subject-collage",
   "createdOn": "2026-12-05",
   "provider": "fal",
   "model": "fal-ai/hunyuan-3d/v3.1/pro/image-to-3d",
@@ -18,5 +18,16 @@
   "printValidated": false,
   "likenessApproved": false,
   "geometryInspected": false,
-  "notes": "AI model of a poster showing several views/options can accidentally blend different views or poster annotations. Inspect actual mesh and compare to real photos before approval."
+  "notes": "AI model of a poster showing several views/options can accidentally blend different views or poster annotations. Inspect actual mesh and compare to real photos before approval.",
+  "visualQA": {
+    "reviewedOn": "2026-12-05",
+    "source": "Fal-generated preview.png (512x512)",
+    "passed": false,
+    "observations": [
+      "Preview displays multiple complete dogs, extra floating components and multiple ring loops in one generated scene",
+      "Not a clean single sitting dog mesh",
+      "Unusable as a faithful physical Mắm keychain"
+    ],
+    "note": "Preview evidence, not a structural analysis of underlying GLB. GLB bytes were not accessible to the local verification environment."
+  }
 }
