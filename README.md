@@ -2,7 +2,7 @@
 
 **Personalized Border Collie 3D keychain and collectible series, from reference images to print-ready models.**
 
-> Status (2026-12-04): Design concept approved, **not yet a finished 3D mesh**. No STL/3MF for Mắm has been validated for printing. The previous interactive mockup was illustrative geometry only and was rejected as visually inaccurate.
+> Status (2026-12-05): Design concept approved. One exploratory AI GLB was generated and **rejected** (multiple dogs in a collage). **No accepted Mắm mesh** and no print-validated STL/3MF exist. The website scaffold is untested.
 
 ## Project goals
 - Recreate **Mắm**, a black-and-white Border Collie, faithfully from owner-supplied photographs.
@@ -30,13 +30,17 @@
 
 ## Where to start
 - [Full brief](docs/project-brief.md)
-- [Decisions and discussion record](docs/decision-log.md)
+- [Decisions and discussion record](docs/decisions.md)
 - [Master sculpt specification](docs/modeling-spec.md)
 - [Bambu Lab print study](docs/bambu-printing.md)
 - [Interactive reviewer specification](docs/review-studio.md)
 - [Reference sources and asset handling](references/README.md)
 - [Roadmap and deliverable gates](ROADMAP.md)
 - [Reusable project workflow](docs/reusable-workflow.md)
+- [Forma (Rust/MCP/3D printing addon) assessment](docs/forma-research-assessment.md)
+- [Optional Forma CAD/DFM experiment](experiments/forma/README.md)
+- [Kiln mesh research assessment](docs/kiln-research-assessment.md)
+- [Open-source Image-to-3D alternatives](docs/open-source-image-to-3d-alternatives.md)
 
 ## Delivery status and safety
 Concept visuals are **rendered ideas**, not proof of printability. Any new 3D model must pass topology, thickness, support, slicer and physical print tests. Source MakerWorld files may have a license; do not redistribute or commercially reuse them without checking permissions.
