@@ -1,13 +1,13 @@
 # MẮM 3D Studio — Roadmap
 
-Updated 2026-12-04. Concept art is not printable geometry.
+Updated 2026-12-05. Concept art is not printable geometry.
 
 | Stage | Deliverable | Status |
 |---|---|---|
 | V0.1 | Mắm photos and MakerWorld source reference | Supplied in conversation, binaries not uploaded here |
 | V0.2 | Realistic five-pose concept image | Direction approved |
-| V0.3 | GitHub docs and review site scaffold | In progress |
-| V0.4 | Detailed master Mắm sculpture | Not built |
+| V0.3 | GitHub docs and review site scaffold | Source/docs committed; website scaffold untested |
+| V0.4 | Detailed master Mắm sculpture | No accepted mesh; generated V0.1 was rejected for multiple subjects |
 | V0.5 | Five final pose meshes | Not built |
 | V0.6 | Interactive viewer displaying real GLB | Scaffold only |
 | V0.7 | Color separation and Bambu Studio validation | Not started |
@@ -16,7 +16,9 @@ Updated 2026-12-04. Concept art is not printable geometry.
 
 ## Next actions
 - [ ] Check MakerWorld source model license and redistribution limits
-- [ ] Analyze supplied Dog_stls.zip / Dog.3mf locally
+- [x] Audit source Dog_stls.zip / Dog.3mf and record existing mesh characteristics
+- [x] Generate and visually reject first multi-object GLB based on concept collage
+- [ ] Re-run MAM-01 using isolated single-photo input after fal credits are restored
 - [ ] Sculpt Mắm face with identifying fur and markings
 - [ ] Present front, side, back and 45-degree renders of actual mesh
 - [ ] Approve MAM-01 before deriving remaining poses
